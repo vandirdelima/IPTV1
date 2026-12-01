@@ -142,9 +142,6 @@ https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:0 tvg-logo="https://televisao.tv/images/sbc-studios.webp" group-title="Filmes Séries My",SBC STUDIOS
 https://video01.brascast.com/tv411747/tv411747/playlist.m3u8
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",TV MIURA
-https://live20.bozztv.com/giatvplayout7/giatv-209397/playlist.m3u8
-
 #EXTINF:0 tvg-logo="" group-title="Filmes Séries My",MEGA ONE
 https://stmv6.voxtvhd.com.br/megaonetv/megaonetv/playlist.m3u8
 
@@ -197,10 +194,6 @@ https://amogonetworx-artflix-3-es.lg.wurl.tv/playlist.m3u8
 https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/3d87816a5e2ae347287ac975afbda5ee.webp" group-title="Filmes Séries My",CLASSICOS DO CINEMA
-https://live20.bozztv.com/giatvplayout7/giatv-208272/playlist.m3u8
-
-
 #EXTINF:0 tvg-logo="" group-title="Filmes Séries My",1980 CHANNEL
 https://stmv2.painelvideocast.com.br/channel80/channel80/playlist.m3u8
 
@@ -211,10 +204,11 @@ https://stmv2.painelvideocast.com.br/movies1/movies1/playlist.m3u8
 #EXTINF:0 tvg-logo="https://3.bp.blogspot.com/-2Vvd-kuG9_0/XQwsOjJQHuI/AAAAAAAABJo/vh8VDKW1KVEwtVMRRkxX--RQj-USBoEnwCLcBGAs/s320/Screenshot_2019-06-20-21-12-40.png" group-title="Filmes Séries My",JSID
 https://video05.logicahost.com.br/tvjsid/tvjsid/chunklist_w1351534938.m3u8
 
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",TV CHANNEL
+https://tvchannel.tvr.ovh/video28392/video28392/playlist.m3u8
 
-
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",CHRISTMAS TV
-https://stmv2.painelvideocast.com.br/christmastv/christmastv/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Filmes Séries My",CLOUDING TV
+https://video04.logicahost.com.br/cloudingtv/cloudingtv/chunklist_w744921863.m3u8
 
 
 ################# BANG BANG WESTERN #####################
@@ -246,8 +240,6 @@ https://ime-cw.otteravision.com/ime/cw/cw_720p.m3u8
 
 ################# CANAIS CLASSIQUE #####################
 
-#EXTINF:0 tvg-logo="https://2.bp.blogspot.com/-Hl4ZQg-OOXs/XYAzPJFp3GI/AAAAAAAAB7Q/KI2zaXaNAUo9Je2RJ39E93EOdJBAJxgfgCLcBGAsYHQ/s320/Screenshot_2019-09-16-22-00-39.png" group-title="Filmes Séries My",MULTI CANAIS
-https://stmv2.painelvideocast.com.br/multicanais/multicanais/playlist.m3u8
 
 
 #EXTINF:0 tvg-logo="https://2.bp.blogspot.com/-Hl4ZQg-OOXs/XYAzPJFp3GI/AAAAAAAAB7Q/KI2zaXaNAUo9Je2RJ39E93EOdJBAJxgfgCLcBGAsYHQ/s320/Screenshot_2019-09-16-22-00-39.png" group-title="Filmes Séries My",CLASSIQUE SÉRIES
@@ -259,11 +251,15 @@ https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 ################# CANAIS SÉRIES #####################
 
 
+#EXTINF:0 tvg-logo="https://imgur.com/Bav8k4e.png" group-title="Filmes Séries My",URBAN SERIES
+http://200.194.238.229:8383/live/urbanseries/playlist.m3u8
+
+#EXTINF:0 tvg-logo="https://imgur.com/9YJF0Hx.png" group-title="Filmes Séries My",AW TV
+https://awtv.nuvemplay.live/hls/stream.m3u8
+
+
 #EXTINF:0 tvg-logo="https://imgur.com/DXHLIcK.png" group-title="Filmes Séries My",SERIES CLASSIC
 https://video10.logicahost.com.br/serieclassic/serieclassic/playlist.m3u8
-
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",CRIME SÉRIES
-https://stmv2.painelvideocast.com.br/crime/crime/playlist.m3u8
 
 
 #EXTINF:0 tvg-logo="" group-title="Filmes Séries My",OS DETETIVES
@@ -274,11 +270,33 @@ https://video11.logicahost.com.br/detetives/detetives/playlist.m3u8
 https://video05.logicahost.com.br/miamivice/miamivice/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",MISSÃO IMPOSSIVEL
-https://stmv2.painelvideocast.com.br/miserie/miserie/playlist.m3u8
-
 #EXTINF:0 tvg-logo="" group-title="Filmes Séries My",COMEDY CLUB
 https://video11.logicahost.com.br/comedyclub/comedyclub/playlist.m3u8
+
+
+#EXTINF:0 tvg-logo="https://imgur.com/CsC9aG5.png" group-title="Filmes Séries My",SONY ONE EMOCOES
+https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/playlist.m3u8
+
+
+#EXTINF:0 tvg-logo="https://imgur.com/SycjYCs.png" group-title="Filmes Séries My",ANDROMEDA
+https://dotjw4onyd4re.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-tcl/master.m3u8?ads.xumo_channelId=88884607
+
+
+#EXTINF:0 tvg-logo="https://imgur.com/QbP41LZ.png" group-title="Filmes Séries My",SERIES GRATUITAS 
+https://d1si3n1st4nkgb.cloudfront.net/10000/88876002/hls/master.m3u8?ads.xumo_channelId=88876002
+
+#EXTINF:-1 tvg-logo="https://imgur.com/u3b0qvI.png" group-title="Filmes Séries My",CLUBE DO TERROR
+https://d1si3n1st4nkgb.cloudfront.net/10000/88876019/hls/master.m3u8?ads.xumo_channelId=88876019
+
+#EXTINF:-1 tvg-logo="https://imgur.com/r01w2xt.png" group-title="Filmes Séries My",OS ARQUIVOS DO FBI
+https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68773c30e9e90f4e11b35d9e/bunnycontent_main.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/n53Cr73.png" group-title="Filmes Séries My",DETETIVES MEDICOS
+https://dotjw4onyd4re.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-tcl/master.m3u8?ads.xumo_channelId=88884608
+
+#EXTINF:-1 tvg-logo="https://imgur.com/c8lqm3N.png" group-title="Filmes Séries My",ASSOMBRACOES
+https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68773ba2e9e90f4e11b35d9d/bunnycontent_main.m3u8
+
 
 #EXTINF:0 tvg-logo="" group-title="Filmes Séries My",THE ARCHIVE
 https://linear-1080.frequency.stream/dist/cineverse/1080/hls/master/playlist.m3u8
@@ -298,142 +316,60 @@ https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043
 #EXTINF:0 tvg-logo="" group-title="Filmes Séries My",UNIVERSAL WESTERNS
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/a121f0f1-6195-47d3-aaeb-aebe124b0511/4.m3u8
 
-
-#EXTINF:0 tvg-logo="https://imgur.com/CsC9aG5.png" group-title="Filmes Séries My",SONY ONE EMOCOES
-https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/playlist.m3u8
-
-
-#EXTINF:0 tvg-logo="https://imgur.com/SycjYCs.png" group-title="Filmes Séries My",ANDROMEDA
-https://dotjw4onyd4re.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-tcl/master.m3u8?ads.xumo_channelId=88884607
-
-
-#EXTINF:0 tvg-logo="https://imgur.com/QbP41LZ.png" group-title="Filmes Séries My",SERIES GRATUITAS 
-https://d1si3n1st4nkgb.cloudfront.net/10000/88876002/hls/master.m3u8?ads.xumo_channelId=88876002
-
-#EXTINF:-1 tvg-logo="https://imgur.com/u3b0qvI.png" group-title="Filmes Séries My",CLUBE DO TERROR
-https://d1si3n1st4nkgb.cloudfront.net/10000/88876019/hls/master.m3u8?ads.xumo_channelId=88876019
-
-
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",TV CHANNEL
-https://tvchannel.tvr.ovh/video28392/video28392/playlist.m3u8
-
-
-#EXTINF:0 tvg-logo="https://imgur.com/Bav8k4e.png" group-title="Filmes Séries My",URBAN SERIES
-http://200.194.238.229:8383/live/urbanseries/playlist.m3u8
-
-#EXTINF:0 tvg-logo="https://imgur.com/9YJF0Hx.png" group-title="Filmes Séries My",AW TV
-https://awtv.nuvemplay.live/hls/stream.m3u8
-
-
-#EXTINF:-1 tvg-logo="" group-title="Filmes Séries My",CLOUDING TV
-https://video04.logicahost.com.br/cloudingtv/cloudingtv/chunklist_w744921863.m3u8
-
-
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",BATMAN
-https://stmv2.painelvideocast.com.br/serial1/serial1/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/r01w2xt.png" group-title="Filmes Séries My",OS ARQUIVOS DO FBI
-https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68773c30e9e90f4e11b35d9e/bunnycontent_main.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/n53Cr73.png" group-title="Filmes Séries My",DETETIVES MEDICOS
-https://dotjw4onyd4re.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-tcl/master.m3u8?ads.xumo_channelId=88884608
-
-#EXTINF:-1 tvg-logo="https://imgur.com/c8lqm3N.png" group-title="Filmes Séries My",ASSOMBRACOES
-https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68773ba2e9e90f4e11b35d9d/bunnycontent_main.m3u8
-
 ################################ FILMES SÉRIES FIM ###############
 
-########################### DESENHOS INICIO #########################
-#EXTINF:0 tvg-logo="" group-title="",#### DESENHOS ####
-
-#EXTINF:0 tvg-logo="" group-title="DESENHOS",RAKUTEN FAMILY
-https://family-rakuten-tv-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6213/master.m3u8
-
-#EXTINF:0 tvg-logo="" group-title="DESENHOS",RETRO CARTOON
-https://stmv1.video.brstream.com.br/retrotv/retrotv/playlist.m3u8
-
-#EXTINF:0 tvg-logo="" group-title="DESENHOS",RETRO CARTOON MARATONA
-https://stmv2.srvif.com/rcartoon/rcartoon/playlist.m3u8
-
-
-#EXTINF:0 tvg-logo="" group-title="DESENHOS",JETSONS
-https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
-
-#EXTINF:0 tvg-logo="https://imgur.com/MjAPvHr.png" group-title="DESENHOS",FOX KIDS
-https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8
-
-#EXTINF:0 tvg-logo="https://imgur.com/4GV2Zop.png" group-title="DESENHOS",URBAN KIDS
-http://200.194.238.229:8383/live/urbankids/playlist.m3u8
-
-#EXTINF:0 tvg-logo="https://imgur.com/1Hjl9HJ.png" group-title="DESENHOS", INSPETOR BUGIGANGA
-https://d1si3n1st4nkgb.cloudfront.net/10000/88876020/hls/master.m3u8?ads.xumo_channelId=88876020
-
-#EXTINF:0 tvg-logo="https://imgur.com/WhWFd21.png" group-title="DESENHOS", TURMA DA MONICA
-https://amg00740-sofa-amg00740c9-lg-br-7304.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:0 tvg-logo="https://imgur.com/Hyz1of0.png" group-title="DESENHOS", SONIC
-https://d1si3n1st4nkgb.cloudfront.net/10000/88876021/hls/master.m3u8?ads.xumo_channelId=88876021
-
-#EXTINF:0 tvg-logo="https://imgur.com/BVL0L15.jpg" group-title="DESENHOS",DUM DUM
-https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/66d1621a454d46374a1e7c49/bunnycontent_main.m3u8
-
-#EXTINF:0 tvg-logo="" group-title="DESENHOS",AnimeTV
-https://stmv2.painelvideocast.com.br/animetv/animetv/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://imgur.com/H8WfuOK.png" group-title="DESENHOS",HALLO ANIME
-https://cdn-5.nxplay.com.br/HALLOANIME/tracks-v1a1/mono.m3u8
-
-#EXTINF:0 tvg-logo="" group-title="DESENHOS",GEEKDOT
-https://stream.ichibantv.com:3764/hybrid/play.m3u8
-
-########################### DESENHOS FIM #########################
 
 ########################### NOTICIAS INICIO #########################
 #EXTINF:0 tvg-logo="" group-title="",#### NOTICIAS ####
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/Uzu2C5M.png" group-title="NOTICIAS",RECORD NEWS
+#EXTINF:-1 tvg-logo="https://imgur.com/Uzu2C5M.png" group-title="Noticias My",RECORD NEWS
 https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8
 
 
-#EXTINF:0 tvg-logo="https://imgur.com/B82qfNP.png" group-title="NOTICIAS",JOVEM PAN NEWS
+#EXTINF:0 tvg-logo="https://imgur.com/B82qfNP.png" group-title="Noticias My",JOVEM PAN NEWS
 https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.m3u8
 
 
-#EXTINF:0 tvg-logo="https://imgur.com/35DF4Ue.png" group-title="NOTICIAS",SBT NEWS
+#EXTINF:0 tvg-logo="https://imgur.com/35DF4Ue.png" group-title="Noticias My",SBT NEWS
 https://amg00527-amg00527c5-amgplt0026.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00527-amg00527c5-amgplt0026/playlist.m3u8
 
-#EXTINF:0 tvg-logo="" group-title="NOTICIAS",CNN
+#EXTINF:0 tvg-logo="" group-title="Noticias My",CNN
 https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/2dBUxlk.png" group-title="NOTICIAS",CNN MONEY
+#EXTINF:-1 tvg-logo="https://imgur.com/2dBUxlk.png" group-title="Noticias My",CNN MONEY
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/050d362b39c14375a498bf75e6631d85/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="https://imgur.com/vSKVrvH.png" group-title="NOTICIAS",NEW BRASIL
+#EXTINF:0 tvg-logo="https://imgur.com/vSKVrvH.png" group-title="Noticias My",NEW BRASIL
 https://amg01391-sbtinfast-amg01391c5-lg-br-6099.playouts.now.amagi.tv/playlist/amg01391-addigital-newbrasil-lgbr/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/gxUjodM.png" group-title="NOTICIAS",CANAL UOL
+#EXTINF:-1 tvg-logo="https://imgur.com/gxUjodM.png" group-title="Noticias My",CANAL UOL
 https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/rVfX5eb.png" group-title="NOTICIAS",VEJA+
+#EXTINF:-1 tvg-logo="https://imgur.com/rVfX5eb.png" group-title="Noticias My",VEJA+
 https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja_h265.m3u8
 
 
 ######################### INTERNACIONAIS ###########################
 
-#EXTINF:0 tvg-logo="" group-title="NOTICIAS",EURONEWS
+#EXTINF:0 tvg-logo="" group-title="Noticias My",EURONEWS
 https://598c4b93.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UGxleF9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="http://www.cxtv.com.br/img/Tvs/Logo/a492cc7ef638fb2911e0c045d4930186.jpg" group-title="NOTICIAS",TELESUR EQ
+#EXTINF:0 tvg-logo="http://www.cxtv.com.br/img/Tvs/Logo/a492cc7ef638fb2911e0c045d4930186.jpg" group-title="Noticias My",TELESUR EQ
 https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
 
-#EXTINF:0 tvg-logo="http://www.cxtv.com.br/img/Tvs/Logo/a492cc7ef638fb2911e0c045d4930186.jpg" group-title="NOTICIAS",TELESUR CR
+#EXTINF:0 tvg-logo="http://www.cxtv.com.br/img/Tvs/Logo/a492cc7ef638fb2911e0c045d4930186.jpg" group-title="Noticias My",TELESUR CR
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8
+
+#EXTINF:0 tvg-logo="" group-title="Noticias My",DW
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream05/streamPlaylist.m3u8
+
+#EXTINF:0 tvg-logo="" group-title="Noticias My",RAI
+https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live_aac128.m3u8
 
 
 
@@ -443,46 +379,46 @@ https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8
 ######################### DOCUMENTÁRIOS ###########################
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/teRJhVJ.png" group-title="DOCUMENTÁRIO", TV HISTORIA
+#EXTINF:-1 tvg-logo="https://imgur.com/teRJhVJ.png" group-title="Doc My", TV HISTORIA
 https://video10.logicahost.com.br/tvhistoria/tvhistoria/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="http://www.cxtv.com.br/img/Tvs/Logo/88b31fb327e6c171af2862bcf03d78e4.png" group-title="DOCUMENTÁRIO",DW Esp
+#EXTINF:0 tvg-logo="http://www.cxtv.com.br/img/Tvs/Logo/88b31fb327e6c171af2862bcf03d78e4.png" group-title="Doc My",DW Esp
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream01/streamPlaylist.m3u8
 
-#EXTINF:0 tvg-logo="http://www.cxtv.com.br/img/Tvs/Logo/88b31fb327e6c171af2862bcf03d78e4.png" group-title="DOCUMENTÁRIO",DW ing
+#EXTINF:0 tvg-logo="http://www.cxtv.com.br/img/Tvs/Logo/88b31fb327e6c171af2862bcf03d78e4.png" group-title="Doc My",DW ing
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/EgHTGvn.png" group-title="DOCUMENTÁRIO",SPACE TODAY TV
+#EXTINF:-1 tvg-logo="https://imgur.com/EgHTGvn.png" group-title="Doc My",SPACE TODAY TV
 https://service.webvideocore.net/CL1olYogIrDWvwqiIKK7eHbBxDyYany25g-L4QOVH5_l5daXY9tfEZPDJS0YHgpW/a_50acwl5q0f0g.m3u8
 
-#EXTINF:0 tvg-logo="" group-title="DOCUMENTÁRIO",LOVE THE PLANET
+#EXTINF:0 tvg-logo="" group-title="Doc My",LOVE THE PLANET
 https://amg01821-lovetvchannels-lovetheplanetsp-tivify-tivify-vycsr.amagi.tv/playlist.m3u8
 
 
 
 ######################### DOCUMENTÁRIOS FIM ###########################
 
-#EXTINF:-1 tvg-logo="https://imgur.com/eemAMuo.png" group-title="DOCUMENTÁRIO",NATURE TIME
+#EXTINF:-1 tvg-logo="https://imgur.com/eemAMuo.png" group-title="Doc My",NATURE TIME
 https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/RrCqjeU.png" group-title="DOCUMENTÁRIO",LOVE NATURE
+#EXTINF:-1 tvg-logo="https://imgur.com/RrCqjeU.png" group-title="Doc My",LOVE NATURE
 https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992139
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/gDPlH5Z.png" group-title="DOCUMENTÁRIO",NATURALEZA SALVAJE
+#EXTINF:-1 tvg-logo="https://imgur.com/gDPlH5Z.png" group-title="Doc My",NATURALEZA SALVAJE
 https://jmp2.uk/rok-098bce44be895630a3e437516fe70853.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/RrCqjeU.png" group-title="DOCUMENTÁRIO", NATURE MOMENTS
+#EXTINF:-1 tvg-logo="https://imgur.com/RrCqjeU.png" group-title="Doc My", NATURE MOMENTS
 https://amg01576-amg01576c2-tcl-us-4894.playouts.now.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/jECssIV.png" group-title="DOCUMENTÁRIO",ANIMAIS
+#EXTINF:-1 tvg-logo="https://imgur.com/jECssIV.png" group-title="Doc My",ANIMAIS
 https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/jECssIV.png" group-title="DOCUMENTÁRIO",NATUREZA
+#EXTINF:-1 tvg-logo="https://imgur.com/jECssIV.png" group-title="Doc My",NATUREZA
 https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8
 
