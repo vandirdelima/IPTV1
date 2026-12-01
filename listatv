@@ -116,123 +116,117 @@ https://srv2.zcast.com.br/edgard4915/edgard4915/playlist.m3u8
 
 ################################ FILMES SÉRIES INICIO ###############
 
-#EXTINF:0 tvg-logo="https://imgur.com/wLzboAU.png" group-title="Filmes Séries My",FILMELIER 
+#EXTINF:0 tvg-logo="https://imgur.com/wLzboAU.png" group-title="Filmes Séries",FILMELIER 
 https://amg00740-sofa-amg00740c8-lg-br-7321.playouts.now.amagi.tv/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="https://imgur.com/OsGti81.png" group-title="Filmes Séries My",FILMELIER PAIXAO
+#EXTINF:0 tvg-logo="https://imgur.com/OsGti81.png" group-title="Filmes Séries",FILMELIER PAIXAO
 https://amg00740-sofa-amg00740c17-tcl-us-8638.playouts.now.amagi.tv/playlist.m3u8
 
-#EXTINF:0 tvg-logo="https://imgur.com/gJb0Nz4.png" group-title="Filmes Séries My",FILMELIER VIDA REAL
+#EXTINF:0 tvg-logo="https://imgur.com/gJb0Nz4.png" group-title="Filmes Séries",FILMELIER VIDA REAL
 https://amg00740-sofa-amg00740c16-tcl-us-8738.playouts.now.amagi.tv/playlist.m3u8
 
-#EXTINF:0 tvg-logo="https://imgur.com/JwdK85f.png" group-title="Filmes Séries My",FILMELIER ESPERANCA
+#EXTINF:0 tvg-logo="https://imgur.com/JwdK85f.png" group-title="Filmes Séries",FILMELIER ESPERANCA
 https://amg00740-sofa-amg00740c13-tcl-us-8730.playouts.now.amagi.tv/playlist.m3u8
 
-#EXTINF:0 tvg-logo="https://imgur.com/0I6DJsj.png" group-title="Filmes Séries My",ADRENALINA PURA TV
+#EXTINF:0 tvg-logo="https://imgur.com/0I6DJsj.png" group-title="Filmes Séries",ADRENALINA PURA TV
 https://amg00740-sofa-amg00740c7-lg-br-7305.playouts.now.amagi.tv/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="https://imgur.com/ziiM83t.png" group-title="Filmes Séries My",ADRENALINA PURA TV HALLOWEEN
+#EXTINF:0 tvg-logo="https://imgur.com/ziiM83t.png" group-title="Filmes Séries",ADRENALINA PURA TV HALLOWEEN
 https://amg00740-sofa-amg00740c15-tcl-us-8747.playouts.now.amagi.tv/playlist.m3u8
 
-#EXTINF:0 tvg-logo="https://televisao.tv/images/sbc.webp" group-title="Filmes Séries My",SBC PIPOCA
+#EXTINF:0 tvg-logo="https://televisao.tv/images/sbc.webp" group-title="Filmes Séries",SBC PIPOCA
 https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 
-#EXTINF:0 tvg-logo="https://televisao.tv/images/sbc-studios.webp" group-title="Filmes Séries My",SBC STUDIOS
+#EXTINF:0 tvg-logo="https://televisao.tv/images/sbc-studios.webp" group-title="Filmes Séries",SBC STUDIOS
 https://video01.brascast.com/tv411747/tv411747/playlist.m3u8
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",MEGA ONE
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",MEGA ONE
 https://stmv6.voxtvhd.com.br/megaonetv/megaonetv/playlist.m3u8
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",NOSSO PLAY
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",NOSSO PLAY
 https://stmv2.srvif.com/channel2/channel2/playlist.m3u8
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",SESSÃO TRASH
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",SESSÃO TRASH
 https://amg00711-zylo-amg00711c12-plex-us-8636.playouts.now.amagi.tv/playlist1080p.m3u8
 
-#EXTINF:0 tvg-logo="https://imgur.com/qQG2O3L.png" group-title="Filmes Séries My", DARKFLIX 
+#EXTINF:0 tvg-logo="https://imgur.com/qQG2O3L.png" group-title="Filmes Séries", DARKFLIX 
 https://darkflix.play.cportal.com.br/live/live/1/stream.m3u8
 
-#EXTINF:0 tvg-logo="https://imgur.com/1i2M7i5.png" group-title="Filmes Séries My",MEDO TV
+#EXTINF:0 tvg-logo="https://imgur.com/1i2M7i5.png" group-title="Filmes Séries",MEDO TV
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68c7aa9ee9e90f4e11dd42ea/bunnycontent_main.m3u8
 
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",CINE CATASTROFE
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",CINE CATASTROFE
 https://video05.logicahost.com.br/cinecatastrofe/cinecatastrofe/playlist.m3u8
 
-#EXTINF:0 tvg-logo="https://imgur.com/E4dyVRL.png" group-title="Filmes Séries My",FILMES AÇÃO TOTAL
+#EXTINF:0 tvg-logo="https://imgur.com/E4dyVRL.png" group-title="Filmes Séries",FILMES AÇÃO TOTAL
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68c7aa01e9e90f4e11dd3dee/bunnycontent_main.m3u8
 
 
 
-#EXTINF:0 tvg-logo="https://imgur.com/92rUCKL.png" group-title="Filmes Séries My",MOVIE SPHERE
+#EXTINF:0 tvg-logo="https://imgur.com/92rUCKL.png" group-title="Filmes Séries",MOVIE SPHERE
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-moviespherebrazil-samsungbr/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="https://imgur.com/IdAizU2.png" group-title="Filmes Séries My", SPARK TV
+#EXTINF:0 tvg-logo="https://imgur.com/IdAizU2.png" group-title="Filmes Séries", SPARK TV
 https://cc-sr15nxkp06uk9.akamaized.net/playlist.m3u8
 
-#EXTINF:0 tvg-logo="https://imgur.com/HBNYdop.png" group-title="Filmes Séries My", CINDIE LITE
+#EXTINF:0 tvg-logo="https://imgur.com/HBNYdop.png" group-title="Filmes Séries", CINDIE LITE
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 
 
 
-#EXTINF:0 tvg-logo="https://imgur.com/caqWa3N.png" group-title="Filmes Séries My",ROMANCE CHANNEL
+#EXTINF:0 tvg-logo="https://imgur.com/caqWa3N.png" group-title="Filmes Séries",ROMANCE CHANNEL
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/3f5318807c544310b8a422251ea1afaa/playlist.m3u8
 
-#EXTINF:0 tvg-logo="https://imgur.com/qSJBvct.png" group-title="Filmes Séries My",MY TIME
+#EXTINF:0 tvg-logo="https://imgur.com/qSJBvct.png" group-title="Filmes Séries",MY TIME
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",CINE FRIKI
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",CINE FRIKI
 https://zylo-cinefriki-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-cinefriki-rakuten/CDN/master.m3u8
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",ARTE FLIX
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",ARTE FLIX
 https://amogonetworx-artflix-3-es.lg.wurl.tv/playlist.m3u8
 
-#EXTINF:0 tvg-logo="https://imgur.com/CsC9aG5.png" group-title="Filmes Séries My",SONY CLASSICS
+#EXTINF:0 tvg-logo="https://imgur.com/CsC9aG5.png" group-title="Filmes Séries",SONY CLASSICS
 https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",1980 CHANNEL
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",1980 CHANNEL
 https://stmv2.painelvideocast.com.br/channel80/channel80/playlist.m3u8
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",CHANNEL 1
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",CHANNEL 1
 https://stmv2.painelvideocast.com.br/movies1/movies1/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="https://3.bp.blogspot.com/-2Vvd-kuG9_0/XQwsOjJQHuI/AAAAAAAABJo/vh8VDKW1KVEwtVMRRkxX--RQj-USBoEnwCLcBGAs/s320/Screenshot_2019-06-20-21-12-40.png" group-title="Filmes Séries My",JSID
+#EXTINF:0 tvg-logo="https://3.bp.blogspot.com/-2Vvd-kuG9_0/XQwsOjJQHuI/AAAAAAAABJo/vh8VDKW1KVEwtVMRRkxX--RQj-USBoEnwCLcBGAs/s320/Screenshot_2019-06-20-21-12-40.png" group-title="Filmes Séries",JSID
 https://video05.logicahost.com.br/tvjsid/tvjsid/chunklist_w1351534938.m3u8
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",TV CHANNEL
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",TV CHANNEL
 https://tvchannel.tvr.ovh/video28392/video28392/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Filmes Séries My",CLOUDING TV
+#EXTINF:-1 tvg-logo="" group-title="Filmes Séries",CLOUDING TV
 https://video04.logicahost.com.br/cloudingtv/cloudingtv/chunklist_w744921863.m3u8
 
 
 ################# BANG BANG WESTERN #####################
 
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",CLASSIQUE TV
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",CLASSIQUE TV
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
 
-#EXTINF:0 tvg-logo="https://2.bp.blogspot.com/-Hl4ZQg-OOXs/XYAzPJFp3GI/AAAAAAAAB7Q/KI2zaXaNAUo9Je2RJ39E93EOdJBAJxgfgCLcBGAsYHQ/s320/Screenshot_2019-09-16-22-00-39.png" group-title="Filmes Séries My",CLASSIQUE WESTERN
-https://stmv2.painelvideocast.com.br/classiquew/classiquew/chunklist_w1097093977.m3u8
 
-#EXTINF:0 tvg-logo="https://2.bp.blogspot.com/-Hl4ZQg-OOXs/XYAzPJFp3GI/AAAAAAAAB7Q/KI2zaXaNAUo9Je2RJ39E93EOdJBAJxgfgCLcBGAsYHQ/s320/Screenshot_2019-09-16-22-00-39.png" group-title="Filmes Séries My",CLASSIQUE BANGBANG
-https://stmv2.painelvideocast.com.br/bangbang/bangbang/playlist.m3u8
-
-
-#EXTINF:0 tvg-logo="https://imgur.com/RnXnExw.png" group-title="Filmes Séries My",GRJNGO WESTERN
+#EXTINF:0 tvg-logo="https://imgur.com/RnXnExw.png" group-title="Filmes Séries",GRJNGO WESTERN
 https://amogonetworx-grjngo-1-eu.plex.wurl.tv/4300.m3u8
 
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",WESTERN BOUND PT
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",WESTERN BOUND PT
 https://ime-wbpo.otteravision.com/ime/wbpo/wbpo1080p.m3u8
 
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",WESTERN BOUND ING
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",WESTERN BOUND ING
 https://ime-cw.otteravision.com/ime/cw/cw_720p.m3u8
 
 
@@ -242,73 +236,73 @@ https://ime-cw.otteravision.com/ime/cw/cw_720p.m3u8
 ################# CANAIS SÉRIES #####################
 
 
-#EXTINF:0 tvg-logo="https://2.bp.blogspot.com/-Hl4ZQg-OOXs/XYAzPJFp3GI/AAAAAAAAB7Q/KI2zaXaNAUo9Je2RJ39E93EOdJBAJxgfgCLcBGAsYHQ/s320/Screenshot_2019-09-16-22-00-39.png" group-title="Filmes Séries My",CLASSIQUE SÉRIES
+#EXTINF:0 tvg-logo="https://2.bp.blogspot.com/-Hl4ZQg-OOXs/XYAzPJFp3GI/AAAAAAAAB7Q/KI2zaXaNAUo9Je2RJ39E93EOdJBAJxgfgCLcBGAsYHQ/s320/Screenshot_2019-09-16-22-00-39.png" group-title="Filmes Séries",CLASSIQUE SÉRIES
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="https://imgur.com/Bav8k4e.png" group-title="Filmes Séries My",URBAN SERIES
+#EXTINF:0 tvg-logo="https://imgur.com/Bav8k4e.png" group-title="Filmes Séries",URBAN SERIES
 http://200.194.238.229:8383/live/urbanseries/playlist.m3u8
 
-#EXTINF:0 tvg-logo="https://imgur.com/9YJF0Hx.png" group-title="Filmes Séries My",AW TV
+#EXTINF:0 tvg-logo="https://imgur.com/9YJF0Hx.png" group-title="Filmes Séries",AW TV
 https://awtv.nuvemplay.live/hls/stream.m3u8
 
 
-#EXTINF:0 tvg-logo="https://imgur.com/DXHLIcK.png" group-title="Filmes Séries My",SERIES CLASSIC
+#EXTINF:0 tvg-logo="https://imgur.com/DXHLIcK.png" group-title="Filmes Séries",SERIES CLASSIC
 https://video10.logicahost.com.br/serieclassic/serieclassic/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",OS DETETIVES
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",OS DETETIVES
 https://video11.logicahost.com.br/detetives/detetives/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",MIAMI VICE
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",MIAMI VICE
 https://video05.logicahost.com.br/miamivice/miamivice/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",COMEDY CLUB
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",COMEDY CLUB
 https://video11.logicahost.com.br/comedyclub/comedyclub/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="https://imgur.com/CsC9aG5.png" group-title="Filmes Séries My",SONY ONE EMOCOES
+#EXTINF:0 tvg-logo="https://imgur.com/CsC9aG5.png" group-title="Filmes Séries",SONY ONE EMOCOES
 https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="https://imgur.com/SycjYCs.png" group-title="Filmes Séries My",ANDROMEDA
+#EXTINF:0 tvg-logo="https://imgur.com/SycjYCs.png" group-title="Filmes Séries",ANDROMEDA
 https://dotjw4onyd4re.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-tcl/master.m3u8?ads.xumo_channelId=88884607
 
 
-#EXTINF:0 tvg-logo="https://imgur.com/QbP41LZ.png" group-title="Filmes Séries My",SERIES GRATUITAS 
+#EXTINF:0 tvg-logo="https://imgur.com/QbP41LZ.png" group-title="Filmes Séries",SERIES GRATUITAS 
 https://d1si3n1st4nkgb.cloudfront.net/10000/88876002/hls/master.m3u8?ads.xumo_channelId=88876002
 
-#EXTINF:-1 tvg-logo="https://imgur.com/u3b0qvI.png" group-title="Filmes Séries My",CLUBE DO TERROR
+#EXTINF:-1 tvg-logo="https://imgur.com/u3b0qvI.png" group-title="Filmes Séries",CLUBE DO TERROR
 https://d1si3n1st4nkgb.cloudfront.net/10000/88876019/hls/master.m3u8?ads.xumo_channelId=88876019
 
-#EXTINF:-1 tvg-logo="https://imgur.com/r01w2xt.png" group-title="Filmes Séries My",OS ARQUIVOS DO FBI
+#EXTINF:-1 tvg-logo="https://imgur.com/r01w2xt.png" group-title="Filmes Séries",OS ARQUIVOS DO FBI
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68773c30e9e90f4e11b35d9e/bunnycontent_main.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/n53Cr73.png" group-title="Filmes Séries My",DETETIVES MEDICOS
+#EXTINF:-1 tvg-logo="https://imgur.com/n53Cr73.png" group-title="Filmes Séries",DETETIVES MEDICOS
 https://dotjw4onyd4re.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-tcl/master.m3u8?ads.xumo_channelId=88884608
 
-#EXTINF:-1 tvg-logo="https://imgur.com/c8lqm3N.png" group-title="Filmes Séries My",ASSOMBRACOES
+#EXTINF:-1 tvg-logo="https://imgur.com/c8lqm3N.png" group-title="Filmes Séries",ASSOMBRACOES
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68773ba2e9e90f4e11b35d9d/bunnycontent_main.m3u8
 
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",THE ARCHIVE
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",THE ARCHIVE
 https://linear-1080.frequency.stream/dist/cineverse/1080/hls/master/playlist.m3u8
 
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",UNIVERSAL ACTION
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",UNIVERSAL ACTION
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/fd4a4071-8a85-4989-9e8b-446ace3b7127/1.m3u8
 
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",UNIVERSAL CRIME
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",UNIVERSAL CRIME
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/8c099bf8-0c15-481f-a109-1a3162361da8/4.m3u8
 
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",UNIVERSAL MOVIE
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",UNIVERSAL MOVIE
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/e7275bfb-fb8d-49d8-969f-854481fa7e71/1.m3u8
 
-#EXTINF:0 tvg-logo="" group-title="Filmes Séries My",UNIVERSAL WESTERNS
+#EXTINF:0 tvg-logo="" group-title="Filmes Séries",UNIVERSAL WESTERNS
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/a121f0f1-6195-47d3-aaeb-aebe124b0511/4.m3u8
 
 ################################ FILMES SÉRIES FIM ###############
